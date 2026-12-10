@@ -1,1 +1,180 @@
-/* Här skrivs all din CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: rgba(32, 35, 42, 1);
+}
+
+/* HEADER */
+
+header {
+    background-color: rgba(32, 35, 42, 1);
+    color: white;
+    padding: 30px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 26px;
+    letter-spacing: 4px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 35px;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #bdbdbd;
+}
+
+/* HOME PAGE */
+
+.hero {
+    height: 650px;
+    background-image: url("https://images.unsplash.com/photo-1523398002811-999ca8dec234");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 65px;
+    letter-spacing: 7px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin: 25px 0 35px;
+}
+
+.button {
+    display: inline-block;
+    background-color: rgba(32, 35, 42, 1);
+    color: white;
+    text-decoration: none;
+    padding: 16px 40px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.button:hover {
+    background-color: #50545e;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 90px 200px;
+}
+
+.intro h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ABOUT PAGE */
+
+.about {
+    text-align: center;
+    padding: 90px 150px;
+}
+
+.about h2 {
+    font-size: 45px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about img {
+    width: 850px;
+    height: 450px;
+    object-fit: cover;
+    margin-top: 40px;
+}
+
+/* SHOP PAGE */
+
+.shop {
+    padding: 80px 100px;
+}
+
+.shop h2 {
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 4px;
+    margin-bottom: 60px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    background-color: white;
+    width: 330px;
+    padding: 18px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin-top: 22px;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.card p {
+    margin: 15px;
+    font-size: 16px;
+}
+
+.card .button {
+    margin-top: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: rgba(32, 35, 42, 1);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    letter-spacing: 2px;
+}
+
